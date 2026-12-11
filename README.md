@@ -52,9 +52,9 @@ flowchart TD
 ## 🔍 3. Ejecución por Disciplina
 
 ### 📋 Business Analysis (BA)
-* **Modelado de Reglas de Negocio:** Definición de lógica para el prorrateo automático de ingresos/rentas y cálculo de estados de vencimiento de servicios.
+* **Modelado de Reglas de Negocio:** Definición de lógica para el prorrateo automático de ingresos y cálculo de estados de vencimiento de servicios.
 * **Normalización de Datos:** Estructuración de tablas relacionales en Google Sheets separando catálogos, registros transaccionales (por fecha/hora) y vistas de análisis.
-* **Integración Funcional de IA:** Diseño de reglas para cruzar inventario de ingredientes disponibles, preferencias y restricciones clínicas para sugerir menús semanales.
+* **Integración Funcional de IA:** Diseño de reglas para cruzar inventario de ingredientes, preferencias y restricciones clínicas para sugerir menús semanales.
 
 ### 🛡️ Quality Assurance (Data QA)
 * **Prevención de Errores en Origen:** Implementación de listas desplegables, formatos estandarizados y campos obligatorios en la Web App para evitar registros nulos o inconsistentes en las hojas de cálculo.
