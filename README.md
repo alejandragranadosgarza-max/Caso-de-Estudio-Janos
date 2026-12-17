@@ -38,8 +38,6 @@ La gestión cotidiana de la salud, la economía doméstica y la capacitación pr
 
 ```mermaid
 
----
-
 flowchart TD
     subgraph Frontend ["Capa de Presentacion (Web Apps / PWA)"]---
         UI1["App Janos Responsiva"]
