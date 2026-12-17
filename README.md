@@ -38,16 +38,16 @@ La gestión cotidiana de la salud, la economía doméstica y la capacitación pr
 
 ---
 flowchart TD
-    subgraph Frontend ["Capa de Presentación (Web Apps / PWA)"]
-        UI1["AppJanos - Mobile First Dark Mode"]
+    subgraph Frontend ["Capa de Presentacion (Web Apps / PWA)"]
+        UI1["App Janos Responsiva"]
         M1["1. Auto Cuidado<br/>Anemia, Hemoglobina, Ferritina<br/>y Nutrientes Diario/Mensual"]
-        M2["2. Bienestar en el Hogar<br/>Nutrición, Servicios y Presupuestos"]
-        M3["3. Auto Capacitación<br/>PWA Modular HTML5/CSS3/JS"]
+        M2["2. Bienestar en el Hogar<br/>Nutricion, Servicios y Presupuestos"]
+        M3["3. Auto Capacitacion<br/>PWA Modular HTML5/CSS3/JS"]
         UI1 --> M1
         UI1 --> M2
     end
 
-    subgraph Logic ["Capa de Lógica e IA (Middleware)"]
+    subgraph Logic ["Capa de Logica e IA (Middleware)"]
         GAS["Google Apps Script"]
         VAL["Validaciones QA en Origen"]
         IA["Prompts / Asistencia IA"]
@@ -58,14 +58,27 @@ flowchart TD
     end
 
     subgraph Data ["Capa de Persistencia (Bases de Datos)"]
-        DB1[("DB 1: Expediente Clínico<br/>Laboratorios, Nutrientes, Signos")]
-        DB2[("DB 2: Bienestar en el Hogar<br/>Menús, Servicios, Presupuestos")]
+        DB1[("DB 1: Expediente Clinico<br/>(Google Sheets)<br/>Laboratorios, Nutrientes, Signos")]
+        DB2[("DB 2: Bienestar en el Hogar<br/>(Google Sheets)<br/>Menus, Servicios, Presupuestos")]
         DB3[("DB 3: Bancos de Estudio<br/>Archivos .js Modulares + Local/Cache")]
         GAS <--> DB1
         GAS <--> DB2
         M3 <--> DB3
     end
 
+    %% Paleta de colores personalizada
+    classDef uiStyle fill:#3c3242,stroke:#995074,stroke-width:2px,color:#FFFFFF
+    classDef logicStyle fill:#995074,stroke:#3c3242,stroke-width:2px,color:#FFFFFF
+    classDef dbStyle fill:#f5eef3,stroke:#995074,stroke-width:2px,color:#3c3242
+
+    class UI1,M1,M2,M3 uiStyle
+    class GAS,VAL,IA logicStyle
+    class DB1,DB2,DB3 dbStyle
+
+    style Frontend fill:#f5eef3,stroke:#3c3242,stroke-width:1px,color:#3c3242
+    style Logic fill:#efe7ee,stroke:#995074,stroke-width:1px,color:#3c3242
+    style Data fill:#ffffff,stroke:#3c3242,stroke-width:1px,color:#3c3242
+```
 ---
 ## 🔍 4. Ejecución por Disciplina
 
