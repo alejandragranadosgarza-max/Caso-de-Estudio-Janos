@@ -42,28 +42,30 @@ La gestión cotidiana de la salud, la economía doméstica y la capacitación pr
 
 Para mantener la integridad de la información y evitar que el usuario interactúe directamente con celdas o lógica interna, el ecosistema separa presentación, lógica y persistencia:
 
-```mermaid
 flowchart TD
-    subgraph Frontend ["📱 Capa de Presentación (Web Apps / PWA)"]
-        UI1[AppJanos - Mobile First Dark Mode]
-        M1[1. Auto Cuidado\nAnemia, Hemoglobina, Ferritina\ny Nutrientes Diario/Mensual]
-        M2[2. Bienestar en el Hogar\nNutrición, Servicios y Presupuestos]
-        M3[3. Auto Capacitación\nPWA Modular HTML5/CSS3/JS]
-        UI1 --> M1 & M2
+    subgraph Frontend ["Capa de Presentación (Web Apps / PWA)"]
+        UI1["AppJanos - Mobile First Dark Mode"]
+        M1["1. Auto Cuidado<br/>Anemia, Hemoglobina, Ferritina<br/>y Nutrientes Diario/Mensual"]
+        M2["2. Bienestar en el Hogar<br/>Nutrición, Servicios y Presupuestos"]
+        M3["3. Auto Capacitación<br/>PWA Modular HTML5/CSS3/JS"]
+        UI1 --> M1
+        UI1 --> M2
     end
 
-    subgraph Logic ["⚙️ Capa de Lógica e IA (Middleware)"]
-        GAS[Google Apps Script]
-        VAL[Validaciones QA en Origen]
-        IA[Prompts / Asistencia IA]
-        M1 & M2 --> VAL --> GAS
+    subgraph Logic ["Capa de Lógica e IA (Middleware)"]
+        GAS["Google Apps Script"]
+        VAL["Validaciones QA en Origen"]
+        IA["Prompts / Asistencia IA"]
+        M1 --> VAL
+        M2 --> VAL
+        VAL --> GAS
         GAS <--> IA
     end
 
-    subgraph Data ["🗄️ Capa de Persistencia (Bases de Datos)"]
-        DB1[(DB 1: Expediente Clínico\nLaboratorios, Nutrientes, Signos)]
-        DB2[(DB 2: Bienestar en el Hogar\nMenús, Servicios, Presupuestos)]
-        DB3[(DB 3: Bancos de Estudio\nArchivos .js Modulares + Local/Cache)]
+    subgraph Data ["Capa de Persistencia (Bases de Datos)"]
+        DB1[("DB 1: Expediente Clínico<br/>Laboratorios, Nutrientes, Signos")]
+        DB2[("DB 2: Bienestar en el Hogar<br/>Menús, Servicios, Presupuestos")]
+        DB3[("DB 3: Bancos de Estudio<br/>Archivos .js Modulares + Local/Cache")]
         GAS <--> DB1
         GAS <--> DB2
         M3 <--> DB3
