@@ -39,7 +39,7 @@ La gestión cotidiana de la salud, la economía doméstica y la capacitación pr
 ---
 
 ```mermaid
-flowchart TD
+flowchart LR
     subgraph Frontend ["Capa de Presentacion (Web Apps / PWA)"]
         UI1["App Janos Responsiva"]
         M1["1. Auto Cuidado<br/>Anemia, Hemoglobina, Ferritina<br/>y Nutrientes Diario/Mensual"]
