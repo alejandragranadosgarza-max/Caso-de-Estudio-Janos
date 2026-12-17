@@ -37,8 +37,10 @@ La gestión cotidiana de la salud, la economía doméstica y la capacitación pr
 - **Laboratorio Técnico:** Espacios dedicados a ingeniería de requerimientos, validación de criterios de aceptación y pruebas de reglas de negocio.
 
 ---
+
+```mermaid
 flowchart TD
-    subgraph Frontend ["Capa de Presentacion (Web Apps / PWA)"]
+    subgraph Frontend ["Capa de Presentacion (Web Apps / PWA)"]---
         UI1["App Janos Responsiva"]
         M1["1. Auto Cuidado<br/>Anemia, Hemoglobina, Ferritina<br/>y Nutrientes Diario/Mensual"]
         M2["2. Bienestar en el Hogar<br/>Nutricion, Servicios y Presupuestos"]
