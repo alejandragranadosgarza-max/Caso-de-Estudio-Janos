@@ -38,10 +38,9 @@ La gestión cotidiana de la salud, la economía doméstica y la capacitación pr
 
 ---
 
-```mermaid
-flowchart TD
+```flowchart LR
     subgraph Frontend ["Capa de Presentacion (Web Apps / PWA)"]
-        UI1["App Janos Lite Responsiva"]
+        UI1["App Janos Responsiva"]
         M1["1. Auto Cuidado<br/>Anemia, Hemoglobina, Ferritina<br/>y Nutrientes Diario/Mensual"]
         M2["2. Bienestar en el Hogar<br/>Nutricion, Servicios y Presupuestos"]
         M3["3. Auto Capacitacion<br/>PWA Modular HTML5/CSS3/JS"]
@@ -50,8 +49,8 @@ flowchart TD
     end
 
     subgraph Logic ["Capa de Logica e IA (Middleware)"]
-        GAS["Google Apps Script"]
         VAL["Validaciones QA en Origen"]
+        GAS["Google Apps Script"]
         IA["Prompts / Asistencia IA"]
         M1 --> VAL
         M2 --> VAL
