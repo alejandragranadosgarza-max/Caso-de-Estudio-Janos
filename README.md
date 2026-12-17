@@ -37,11 +37,6 @@ La gestión cotidiana de la salud, la economía doméstica y la capacitación pr
 - **Laboratorio Técnico:** Espacios dedicados a ingeniería de requerimientos, validación de criterios de aceptación y pruebas de reglas de negocio.
 
 ---
-
-## 🏗️ 3. Arquitectura y Flujo de Datos (Enfoque BA & Técnico)
-
-Para mantener la integridad de la información y evitar que el usuario interactúe directamente con celdas o lógica interna, el ecosistema separa presentación, lógica y persistencia:
-
 flowchart TD
     subgraph Frontend ["Capa de Presentación (Web Apps / PWA)"]
         UI1["AppJanos - Mobile First Dark Mode"]
@@ -70,8 +65,8 @@ flowchart TD
         GAS <--> DB2
         M3 <--> DB3
     end
----
 
+---
 ## 🔍 4. Ejecución por Disciplina
 
 ### 📋 Business Analysis (BA)
