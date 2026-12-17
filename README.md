@@ -1,77 +1,103 @@
-# 🏥🏠 Ecosistema JANOS — Gestión Integral Asistida con IA
+# 🏥🏠🎓 Ecosistema JANOS — Gestión Integral Asistida con IA
 
-![Estado](https://shields.io)
-![Enfoque](https://shields.io)
-![Stack](https://shields.io)
+![Estado](https://img.shields.io/badge/Estado-En%20Evoluci%C3%B3n-995074?style=flat-square)
+![Enfoque](https://img.shields.io/badge/Enfoque-PO%20%7C%20BA%20%7C%20Data%20QA-3c3242?style=flat-square)
+![Stack](https://img.shields.io/badge/Stack-Google%20Apps%20Script%20%7C%20HTML5%2FCSS3%2FJS%20%7C%20PWA-6b21a8?style=flat-square)
 
-> **Proyecto Personal / Laboratorio Técnico** creado para resolver el monitoreo oportuno de indicadores clínicos (hemoglobina y ferritina) y optimizar la administración financiera y nutricional del hogar, aplicando metodologías de **Product Ownership, Business Analysis y Data QA** sobre un entorno Low-Code.
+> **Proyecto Personal / Laboratorio Técnico** diseñado para centralizar el monitoreo de salud clínica (anemia ferropénica), la administración financiera y nutricional del hogar, y el entrenamiento continuo en roles de tecnología. Construido aplicando metodologías de **Product Ownership, Business Analysis y Data QA** sobre entornos Low-Code y Web.
 
 ---
 
 ## 🎯 1. El Problema y la Motivación (Visión PO)
 
-La gestión cotidiana de diagnósticos médicos y finanzas domésticas suele estar dispersa en múltiples notas o hojas de cálculo manuales difíciles de operar desde el celular:
-* **En Salud:** El seguimiento aislado de estudios clínicos (anemia/ferritina), síntomas por hora y alimentación dificulta detectar patrones y tomar decisiones informadas.
-* **En el Hogar:** El control manual de fechas de corte de servicios, prorrateo de gastos y planeación de menús acordes a restricciones médicas genera fricción operativa y riesgo de recargos.
+La gestión cotidiana de la salud, la economía doméstica y la capacitación profesional suele fragmentarse en notas sueltas, hojas de cálculo manuales y archivos dispersos difíciles de operar desde el celular:
+- **En Auto Cuidado:** El seguimiento aislado de estudios clínicos (hemoglobina y ferritina), síntomas y comidas dificulta correlacionar qué nutrientes se consumen día a día y mes a mes frente a una condición de anemia ferropénica.
+- **En Bienestar en el Hogar:** El control manual de fechas de corte de servicios, presupuestos y planeación de menús acordes a restricciones médicas genera fricción operativa y riesgo de recargos.
+- **En Auto Capacitación:** La preparación en estándares como ISTQB v4.0, BABOK v3, Scrum y UX/UI requiere práctica activa, retroalimentación por intentos y trazabilidad de progreso.
 
-**Objetivo del MVP:** Centralizar ambos dominios en una sola interfaz móvil intuitiva, rápida y libre de errores de captura, utilizando la Inteligencia Artificial como asistente de análisis y recomendación.
+**Objetivo del Ecosistema:** Integrar los tres dominios en una experiencia móvil intuitiva, desacoplada y libre de errores de captura, apoyada en Inteligencia Artificial para el análisis de patrones y recomendaciones accionables.
 
 ---
 
-## 🏗️ 2. Arquitectura y Flujo de Datos (Enfoque BA & Técnico)
+## 🧩 2. Los Tres Pilares del Ecosistema
 
-Para mantener la integridad de la información y evitar que el usuario interactúe directamente con las celdas, diseñé una estructura desacoplada en tres capas dentro del ecosistema de Google:
+### 1. 🩺 Auto Cuidado (Salud Clínica y Nutrientes)
+- **Seguimiento de anemia ferropénica:** Registro estructurado de estudios de laboratorio (hemoglobina y ferritina) para comparar tendencias en el tiempo.
+- **Análisis de nutrientes (diario y mensual):** Cruce de alimentos consumidos contra el aporte nutricional diario y acumulado por mes, facilitando decisiones informadas junto con el seguimiento médico.
+- **Bitácora contextual:** Registro por fecha/hora de comidas, suplementos, signos vitales y síntomas para detectar patrones.
+
+### 2. 🏠 Bienestar en el Hogar (Nutrición y Finanzas)
+- **Nutrición y menús:** Planeación de comidas semanales alineadas a los ingredientes disponibles, preferencias y restricciones clínicas.
+- **Seguimiento de pago de servicios:** Control de fechas de corte, recordatorios de vencimiento y estados de pago para evitar recargos.
+- **Presupuestos:** Registro y prorrateo automático de ingresos y gastos fijos/variables del hogar.
+
+### 3. 🎓 Auto Capacitación (Desarrollo Profesional BA / PO / QA)
+- **Plataforma Modular PWA:** Aplicación web instalable en móvil y escritorio con bancos de preguntas independientes por disciplina (Testing ISTQB v4.0, Business Analysis BABOK v3, Scrum, UX/UI y Conceptos Técnicos).
+- **Entrenamiento adaptativo:** Barajado aleatorio de reactivos y opciones, marcador de intentos (1er chance, 2do chance, 3+ chances y pendientes) y rondas focalizadas de repaso.
+- **Laboratorio Técnico:** Espacios dedicados a ingeniería de requerimientos, validación de criterios de aceptación y pruebas de reglas de negocio.
+
+---
+
+## 🏗️ 3. Arquitectura y Flujo de Datos (Enfoque BA & Técnico)
+
+Para mantener la integridad de la información y evitar que el usuario interactúe directamente con celdas o lógica interna, el ecosistema separa presentación, lógica y persistencia:
 
 ```mermaid
 flowchart TD
-    subgraph Frontend ["📱 Capa de Presentación (Web App)"]
-        UI[AppJanos - HTML5/CSS3 Dark Mode]
-        M1[Módulo Autocuidado]
-        M2[Módulo Admón. Hogar]
-        UI --> M1 & M2
+    subgraph Frontend ["📱 Capa de Presentación (Web Apps / PWA)"]
+        UI1[AppJanos - Mobile First Dark Mode]
+        M1[1. Auto Cuidado\nAnemia, Hemoglobina, Ferritina\ny Nutrientes Diario/Mensual]
+        M2[2. Bienestar en el Hogar\nNutrición, Servicios y Presupuestos]
+        M3[3. Auto Capacitación\nPWA Modular HTML5/CSS3/JS]
+        UI1 --> M1 & M2
     end
 
     subgraph Logic ["⚙️ Capa de Lógica e IA (Middleware)"]
         GAS[Google Apps Script]
         VAL[Validaciones QA en Origen]
-        IA[Prompts / Integración IA]
+        IA[Prompts / Asistencia IA]
         M1 & M2 --> VAL --> GAS
         GAS <--> IA
     end
 
     subgraph Data ["🗄️ Capa de Persistencia (Bases de Datos)"]
-        DB1[(DB 1: Expediente Clínico\nCiclo, Comidas, Signos Vitales)]
-        DB2[(DB 2: Admón. Hogar\nServicios, División Ingresos, Menú)]
+        DB1[(DB 1: Expediente Clínico\nLaboratorios, Nutrientes, Signos)]
+        DB2[(DB 2: Bienestar en el Hogar\nMenús, Servicios, Presupuestos)]
+        DB3[(DB 3: Bancos de Estudio\nArchivos .js Modulares + Local/Cache)]
         GAS <--> DB1
         GAS <--> DB2
+        M3 <--> DB3
     end
-```
-
 ---
 
-## 🔍 3. Ejecución por Disciplina
+## 🔍 4. Ejecución por Disciplina
 
 ### 📋 Business Analysis (BA)
-* **Modelado de Reglas de Negocio:** Definición de lógica para el prorrateo automático de ingresos y cálculo de estados de vencimiento de servicios.
-* **Normalización de Datos:** Estructuración de tablas relacionales en Google Sheets separando catálogos, registros transaccionales (por fecha/hora) y vistas de análisis.
-* **Integración Funcional de IA:** Diseño de reglas para cruzar inventario de ingredientes, preferencias y restricciones clínicas para sugerir menús semanales.
+- **Modelado de Reglas de Negocio:** Definición de lógica para el prorrateo automático de presupuestos, estados de vencimiento de servicios y cálculo acumulado de nutrientes por periodo.
+- **Normalización de Datos:** Separación de catálogos, registros transaccionales (por fecha/hora) y vistas de análisis en libros independientes de Google Sheets mediante rangos con nombre.
+- **Integración Funcional de IA:** Diseño de reglas para cruzar inventario de ingredientes, preferencias y objetivos nutricionales relacionados con la anemia ferropénica.
 
 ### 🛡️ Quality Assurance (Data QA)
-* **Prevención de Errores en Origen:** Implementación de listas desplegables, formatos estandarizados y campos obligatorios en la Web App para evitar registros nulos o inconsistentes en las hojas de cálculo.
-* **Pruebas End-to-End (E2E):** Validación de lectura y escritura bidireccional entre los formularios móviles y ambos libros de Google Sheets, asegurando trazabilidad sin pérdida de datos.
+- **Prevención de Errores en Origen:** Listas desplegables, formatos estandarizados y validaciones de campos obligatorios en la interfaz para evitar registros nulos o inconsistentes.
+- **Pruebas End-to-End (E2E):** Verificación de lectura/escritura bidireccional entre los formularios móviles y las hojas de cálculo, asegurando trazabilidad sin pérdida de datos.
+- **Mantenibilidad Modular:** Separación de archivos de preguntas, estilos y lógica (JS) en la PWA de capacitación para facilitar cambios aislados sin romper flujos existentes.
 
 ---
 
-## 🖼️ 4. Capturas de la Interfaz (Mockups / Datos Ficticios)
+## 🖼️ 5. Capturas de la Interfaz (Datos Ficticios)
 
 > *Nota: Todos los datos mostrados en las capturas son ficticios para fines de demostración y privacidad.*
 
-| Pantalla Principal (Módulo Autocuidado) | Gestión del Hogar y Servicios |
-| :---: | :---: |
-| ![Autocuidado](assets/appjanos-autocuidado.png) | ![Hogar](assets/appjanos-hogar.png) |
-| *Acceso rápido a bitácora clínica, signos vitales y registro de comidas.* | *Control de pagos de servicios, división de gastos y menús sugeridos.* |
+| Auto Cuidado | Bienestar en el Hogar | Auto Capacitación (PWA) |
+| :---: | :---: | :---: |
+| ![Auto Cuidado](assets/appjanos-autocuidado.png) | ![Bienestar en el Hogar](assets/appjanos-hogar.png) | ![Auto Capacitación](assets/plataforma-capacitacion.png) |
+| *Monitoreo clínico, signos vitales y análisis de nutrientes.* | *Control de servicios, presupuestos y menús.* | *Entrenamiento modular instalable en móvil y web.* |
 
 ---
 
-## 💡 5. Aprendizajes Clave (Empatía Técnica)
-Construir este prototipo de inicio a fin me permitió experimentar de primera mano las limitaciones reales de los entornos de desarrollo (gestión de caché en navegadores móviles, tiempos de respuesta en scripts y manejo de estados), fortaleciendo mi capacidad para redactar **historias de usuario, contratos de datos y criterios de aceptación** mucho más realistas y accionables para los equipos de ingeniería.
+## 💡 6. Aprendizajes Clave (Empatía Técnica)
+
+Construir este ecosistema de inicio a fin me permitió enfrentar limitaciones reales de los entornos de desarrollo:
+- **Contratos de datos antes de la UI:** Congelar la estructura de campos y rangos con nombre antes de modificar pantallas reduce retrabajos y errores en producción.
+- **Gestión de caché y PWA:** Resolver problemas de actualización en navegadores móviles (Service Worker, `manifest.json` y versionado de caché) fortaleció mi criterio para definir pruebas de despliegue.
+- **Modularización y criterios de aceptación:** Separar dominios funcionales y redactar checklists previos antes de codificar mejora la calidad y facilita el trabajo colaborativo con equipos de ingeniería.
