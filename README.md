@@ -36,9 +36,10 @@ La gestión cotidiana de la salud, la economía doméstica y la capacitación pr
 - **Entrenamiento adaptativo:** Barajado aleatorio de reactivos y opciones, marcador de intentos (1er chance, 2do chance, 3+ chances y pendientes) y rondas focalizadas de repaso.
 - **Laboratorio Técnico:** Espacios dedicados a ingeniería de requerimientos, validación de criterios de aceptación y pruebas de reglas de negocio.
 
+```mermaid
+
 ---
 
-```mermaid
 flowchart TD
     subgraph Frontend ["Capa de Presentacion (Web Apps / PWA)"]---
         UI1["App Janos Responsiva"]
