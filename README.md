@@ -3,7 +3,7 @@
 ![Estado](https://img.shields.io/badge/Estado-En%20Aprendizaje%20y%20Evoluci%C3%B3n-995074?style=flat-square)
 ![Enfoque](https://img.shields.io/badge/Metodolog%C3%ADa-Reglas%20%7C%20Validaci%C3%B3n%20%7C%20Mejora%20Continua-3c3242?style=flat-square)
 
-> **Proyecto Personal:** Este espacio documenta cómo estoy construyendo tres herramientas prácticas para mi día a día apoyándome en Inteligencia Artificial y otras tecnologías (AppScript con Sheets). No busca mostrar conocimiento profesional ni perfección técnica (desarrollo), sino **cómo trabajo ante retos reales y necesidades**: mediante la definición de qué necesito, establecer objetivos, priorizar funcionalidades, investigar lo desconocido desde temas variados como: salud, finanzas personales y reforzamiento de conceptos clave para mis roles de Product Owner, BA, QA así como el aprendizaje continúo a la hora de enfrentarme con bugs.
+> **Proyecto Personal:** Este espacio documenta cómo estoy construyendo tres herramientas prácticas para mi día a día apoyándome en Inteligencia Artificial y otras tecnologías (Apps Script con Google Sheets). No busca mostrar conocimiento experto ni perfección técnica en desarrollo, sino cómo trabajo ante retos reales y necesidades: definiendo qué necesito, estableciendo objetivos, priorizando funcionalidades e investigando lo desconocido en temas tan variados como salud, finanzas personales y el reforzamiento de conceptos clave para mis roles de Product Owner, BA y QA, además del aprendizaje continuo al enfrentarme con bugs.
 
 ---
 
