@@ -4,7 +4,7 @@
 ![Enfoque](https://img.shields.io/badge/Enfoque-PO%20%7C%20BA%20%7C%20Data%20QA-3c3242?style=flat-square)
 ![Stack](https://img.shields.io/badge/Stack-Google%20Apps%20Script%20%7C%20HTML5%2FCSS3%2FJS%20%7C%20PWA-6b21a8?style=flat-square)
 
-> **Proyecto Personal / Laboratorio Técnico** diseñado para centralizar el monitoreo de salud clínica (anemia ferropénica), la administración financiera y nutricional del hogar, y el entrenamiento continuo en roles de tecnología. Construido aplicando metodologías de **Product Ownership, Business Analysis y Data QA** sobre entornos Low-Code y Web.
+> **Proyectos Personales** .
 
 ---
 
