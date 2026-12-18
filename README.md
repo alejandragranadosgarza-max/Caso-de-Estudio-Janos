@@ -1,4 +1,4 @@
-# ### <img src="assets/icons/autocuidado.svg" width="20" height="20" alt="Auto Cuidado" /><img src="assets/icons/hogar.svg" width="20" height="20" alt="Bienestar en el Hogar" /><img src="assets/icons/capacitacion.svg" width="20" height="20" alt="Auto Capacitación" />  Ecosistema JANOS — Gestión Integral Asistida con IA
+### <img src="assets/icons/salud-bienestar.svg" width="20" height="20" alt="Auto Cuidado" /><img src="assets/icons/finanzas-presupuesto.svg" width="20" height="20" alt="Bienestar en el Hogar" /><img src="assets/icons/capacitacion.svg" width="20" height="20" alt="Auto Capacitación" />  Ecosistema JANOS — Gestión Integral Asistida con IA
 
 ![Estado](https://img.shields.io/badge/Estado-En%20Evoluci%C3%B3n-995074?style=flat-square)
 ![Enfoque](https://img.shields.io/badge/Enfoque-PO%20%7C%20BA%20%7C%20Data%20QA-3c3242?style=flat-square)
