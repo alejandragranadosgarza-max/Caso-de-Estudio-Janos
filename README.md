@@ -21,7 +21,7 @@ Espacio propio para practicar y reforzar temas de análisis de negocio, pruebas 
 ---
 
 <p align="center">
-  <img src="assets/motivacion.jpg" width="50%" alt="Motivación y Necesidad - Ecosistema JANOS" />
+  <img src="assets/Motivacion.jpeg" width="50%" alt="Motivación y Necesidad - Ecosistema JANOS" />
 </p>
 
 Necesitaba ordenar información importante que normalmente se dispersa en notas sueltas o archivos difíciles de revisar desde el celular: salud, gastos del hogar y estudio.
@@ -34,9 +34,11 @@ En lugar de esperar a saberlo todo para empezar, decidí usar la IA como apoyo p
 
 ---
 
-## 🧭 2. Mi forma de trabajar (Metodología)
+<p align="center">
+  <img src="assets/Met_trabajo.jpeg" width="50%" alt="Motivación y Necesidad - Ecosistema JANOS" />
+</p>
 
-Cada mejora que hago en estos tres módulos sigue un ciclo simple:
+Cada mejora que hago en estos tres módulos sigue un ciclo simple de co - creación con herramientas de IA:
 
 1. **Partir de un problema real:** ¿Qué necesito resolver hoy y qué no me aporta valor por ahora?
 2. **Aterrizar reglas antes de mover cosas:** Decidir qué datos entran, cuáles son obligatorios y qué no debería cambiar.
