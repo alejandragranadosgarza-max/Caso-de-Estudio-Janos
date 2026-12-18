@@ -1,15 +1,46 @@
-# Ecosistema JANOS — Gestión Integral Asistida con IA
+# Ecosistema JANOS — Laboratorio Personal de Gestión y Aprendizaje con IA
 
-> **Proyectos Personales** 
+![Estado](https://img.shields.io/badge/Estado-En%20Aprendizaje%20y%20Evoluci%C3%B3n-995074?style=flat-square)
+![Enfoque](https://img.shields.io/badge/Metodolog%C3%ADa-Reglas%20%7C%20Validaci%C3%B3n%20%7C%20Mejora%20Continua-3c3242?style=flat-square)
 
-### <img src="assets/icons/capacitacion.svg" width="36" height="36" align="absmiddle" alt="Auto Cuidado" /> 1. Auto Cuidado
-### <img src="assets/icons/finanzas-presupuesto.svg" width="36" height="36" align="absmiddle" alt="Bienestar en el Hogar" /> 2. Bienestar en el Hogar
-### <img src="assets/icons/salud-bienestar.svg" width="36" height="36" align="absmiddle" alt="Auto Capacitación" /> 3. Auto Capacitación
+> **Proyecto Personal:** Este espacio documenta cómo estoy construyendo tres herramientas prácticas para mi día a día apoyándome en Inteligencia Artificial. No busca mostrar perfección técnica, sino **cómo trabajo ante un reto real**: definir qué necesito, investigar, hacer las preguntas correctas, poner reglas claras, probar si lo que responde la IA tiene sentido y saber pedir ayuda cuando toca.
 
-![Estado](https://img.shields.io/badge/Estado-En%20Evoluci%C3%B3n-995074?style=flat-square)
-![Enfoque](https://img.shields.io/badge/Enfoque-PO%20%7C%20BA%20%7C%20Data%20QA-3c3242?style=flat-square)
-![Stack](https://img.shields.io/badge/Stack-Google%20Apps%20Script%20%7C%20HTML5%2FCSS3%2FJS%20%7C%20PWA-6b21a8?style=flat-square)
+---
 
+### <img src="assets/icons/salud-bienestar.svg" width="38" height="38" align="absmiddle" alt="Auto Cuidado" /> 1. Auto Cuidado
+Seguimiento personal para acompañar mi anemia ferropénica (hemoglobina y ferritina) y revisar los nutrientes que consumo por día y por mes.
+
+### <img src="assets/icons/finanzas-presupuesto.svg" width="38" height="38" align="absmiddle" alt="Bienestar en el Hogar" /> 2. Bienestar en el Hogar
+Organización práctica de la nutrición diaria, fechas de pago de servicios y presupuestos del hogar.
+
+### <img src="assets/icons/capacitacion.svg" width="38" height="38" align="absmiddle" alt="Auto Capacitación" /> 3. Auto Capacitación
+Espacio propio para practicar y reforzar temas de análisis de negocio, pruebas y formas de trabajo en proyectos de tecnología.
+
+---
+
+## 🎯 1. Por qué existe este proyecto
+
+Necesitaba ordenar información importante que normalmente se dispersa en notas sueltas o archivos difíciles de revisar desde el celular: salud, gastos del hogar y estudio.
+
+En lugar de esperar a saberlo todo para empezar, decidí usar la IA como apoyo para construir paso a paso —**pero sin delegar mi criterio**—. El verdadero reto no ha sido solo que algo funcione, sino aprender a:
+- **Entender qué necesito primero** antes de pedir cambios o pantallas.
+- **Definir reglas claras** para que la información se guarde bien y no se mezcle.
+- **Validar lo que me entrega la herramienta** contra la realidad (si algo no cuadra, se revisa y se corrige).
+- **Saber qué investigar, qué preguntar y a quién pedir ayuda** cuando aparece un concepto o un error que todavía no domino.
+
+---
+
+## 🧭 2. Mi forma de trabajar (Metodología)
+
+Cada mejora que hago en estos tres módulos sigue un ciclo simple:
+
+1. **Partir de un problema real:** ¿Qué necesito resolver hoy y qué no me aporta valor por ahora?
+2. **Aterrizar reglas antes de mover cosas:** Decidir qué datos entran, cuáles son obligatorios y qué no debería cambiar.
+3. **Avanzar en pasos cortos:** Probar un cambio a la vez para saber exactamente qué funcionó y qué falló.
+4. **Cuestionar y validar:** Revisar si el resultado coincide con lo que pasa en la vida real; si no, replantear la pregunta.
+5. **Documentar para aprender:** Anotar qué salió mal y por qué, para entender el concepto cuando lo vuelva a ver.
+
+> *Hay términos y herramientas en este proyecto que todavía estoy aprendiendo. Los incluyo solo cuando ya entiendo para qué sirven, y dejo el resto abierto para seguir descubriéndolos con la práctica.*
 ---
 
 ## 🎯 1. El Problema y la Motivación (Visión PO)
