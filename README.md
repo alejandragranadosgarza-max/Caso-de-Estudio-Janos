@@ -20,7 +20,9 @@ Espacio propio para practicar y reforzar temas de análisis de negocio, pruebas 
 
 ---
 
-## 🎯 1. Por qué existe este proyecto
+<p align="center">
+  <img src="assets/motivacion.jpg" width="50%" alt="Motivación y Necesidad - Ecosistema JANOS" />
+</p>
 
 Necesitaba ordenar información importante que normalmente se dispersa en notas sueltas o archivos difíciles de revisar desde el celular: salud, gastos del hogar y estudio.
 
