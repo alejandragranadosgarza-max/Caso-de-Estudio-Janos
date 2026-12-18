@@ -2,9 +2,9 @@
 
 > **Proyectos Personales** 
 
-### <img src="assets/icons/capacitación.svg" width="36" height="36" align="absmiddle" alt="Auto Cuidado" /> 1. Auto Cuidado
-### <img src="assets/icons/finanzas_presupuesto.svg" width="36" height="36" align="absmiddle" alt="Bienestar en el Hogar" /> 2. Bienestar en el Hogar
-### <img src="assets/icons/salud_bienestar.svg" width="36" height="36" align="absmiddle" alt="Auto Capacitación" /> 3. Auto Capacitación
+### <img src="assets/icons/capacitacion.svg" width="36" height="36" align="absmiddle" alt="Auto Cuidado" /> 1. Auto Cuidado
+### <img src="assets/icons/finanzas-presupuesto.svg" width="36" height="36" align="absmiddle" alt="Bienestar en el Hogar" /> 2. Bienestar en el Hogar
+### <img src="assets/icons/salud-bienestar.svg" width="36" height="36" align="absmiddle" alt="Auto Capacitación" /> 3. Auto Capacitación
 
 ![Estado](https://img.shields.io/badge/Estado-En%20Evoluci%C3%B3n-995074?style=flat-square)
 ![Enfoque](https://img.shields.io/badge/Enfoque-PO%20%7C%20BA%20%7C%20Data%20QA-3c3242?style=flat-square)
