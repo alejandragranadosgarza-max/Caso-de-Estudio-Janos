@@ -3,19 +3,20 @@
 ![Estado](https://img.shields.io/badge/Estado-En%20Aprendizaje%20y%20Evoluci%C3%B3n-995074?style=flat-square)
 ![Enfoque](https://img.shields.io/badge/Metodolog%C3%ADa-Reglas%20%7C%20Validaci%C3%B3n%20%7C%20Mejora%20Continua-3c3242?style=flat-square)
 
-> **Proyecto Personal:** Este espacio documenta cómo estoy construyendo tres herramientas prácticas para mi día a día apoyándome en Inteligencia Artificial y otras tecnologías (Apps Script con Google Sheets). No busca mostrar conocimiento experto ni perfección técnica en desarrollo, sino cómo trabajo ante retos reales y necesidades: definiendo qué necesito, estableciendo objetivos, priorizando funcionalidades e investigando lo desconocido en temas tan variados como salud, finanzas personales y el reforzamiento de conceptos clave para mis roles de Product Owner, BA y QA, además del aprendizaje continuo al enfrentarme con bugs.
-A continuación muestro un resumen de cuáles son estos desarrollos, conocimientos y metodología aplicada así como los valiosos aprendizajes.
+> **Resumen:** Este espacio documenta cómo estoy construyendo tres herramientas prácticas para mi día a día apoyándome en Inteligencia Artificial y otras tecnologías (Apps Script con Google Sheets). No busca mostrar conocimiento experto ni perfección técnica en desarrollo, sino cómo trabajo ante retos reales y necesidades: definiendo qué necesito, estableciendo objetivos, priorizando funcionalidades e investigando lo desconocido en temas tan variados como salud, finanzas personales y el reforzamiento de conceptos clave para mis roles de Product Owner, BA y QA, además del aprendizaje continuo y fascinante al enfrentarme con bugs.
+>
+> A continuación muestro un resumen de cuáles son estos desarrollos, conocimientos y metodología aplicada, así como los valiosos aprendizajes.
 > 
 ---
 
 ### <img src="assets/icons/salud-bienestar.svg" width="38" height="38" align="absmiddle" alt="Auto Cuidado" /> 1. Auto Cuidado
-Seguimiento personal para acompañar mi anemia ferropénica (hemoglobina y ferritina) y revisar los nutrientes que consumo por día y por mes.
+Seguimiento oportuno de los niveles de hemoglobina y ferritina, con alertas para identificar si bajan y recomendaciones prácticas para apoyar el tratamiento de hierro.
 
 ### <img src="assets/icons/finanzas-presupuesto.svg" width="38" height="38" align="absmiddle" alt="Bienestar en el Hogar" /> 2. Bienestar en el Hogar
-Organización práctica de la nutrición diaria, fechas de pago de servicios y presupuestos del hogar.
+Organización práctica de la nutrición diaria para contemplar alimentos nutritivos y con hierro de fácil absorción, así como sugerencias para aprovechar mejor el hierro no hemo. Adicionalmente, en otros módulos se da seguimiento a las fechas de pago de servicios y presupuestos del hogar.
 
 ### <img src="assets/icons/capacitacion.svg" width="38" height="38" align="absmiddle" alt="Auto Capacitación" /> 3. Auto Capacitación
-Espacio propio para practicar y reforzar temas de análisis de negocio, pruebas y formas de trabajo en proyectos de tecnología.
+Espacio propio para practicar y reforzar temas de análisis de negocio, pruebas y formas de trabajo en proyectos de tecnología, a fin de mantenerme actualizada.
 
 ---
 
