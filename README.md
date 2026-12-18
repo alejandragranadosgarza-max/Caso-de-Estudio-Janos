@@ -5,6 +5,9 @@
 
 > **Proyecto Personal:** Este espacio documenta cómo estoy construyendo tres herramientas prácticas para mi día a día apoyándome en Inteligencia Artificial y otras tecnologías (Apps Script con Google Sheets). No busca mostrar conocimiento experto ni perfección técnica en desarrollo, sino cómo trabajo ante retos reales y necesidades: definiendo qué necesito, estableciendo objetivos, priorizando funcionalidades e investigando lo desconocido en temas tan variados como salud, finanzas personales y el reforzamiento de conceptos clave para mis roles de Product Owner, BA y QA, además del aprendizaje continuo al enfrentarme con bugs.
 
+A continuación muestro un resumen de cuáles son estos desarrollos, conocimientos y metodología aplicada así como los valiosos aprendizajes.
+<
+
 ---
 
 ### <img src="assets/icons/salud-bienestar.svg" width="38" height="38" align="absmiddle" alt="Auto Cuidado" /> 1. Auto Cuidado
