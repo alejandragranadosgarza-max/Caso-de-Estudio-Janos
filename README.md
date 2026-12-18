@@ -1,8 +1,12 @@
-### <img src="assets/icons/salud-bienestar.svg" width="20" height="20" alt="Auto Cuidado" /><img src="assets/icons/finanzas-presupuesto.svg" width="20" height="20" alt="Bienestar en el Hogar" /><img src="assets/icons/capacitacion.svg" width="20" height="20" alt="Auto Capacitación" />  Ecosistema JANOS — Gestión Integral Asistida con IA
+# Ecosistema JANOS — Gestión Integral Asistida con IA
 
 ![Estado](https://img.shields.io/badge/Estado-En%20Evoluci%C3%B3n-995074?style=flat-square)
 ![Enfoque](https://img.shields.io/badge/Enfoque-PO%20%7C%20BA%20%7C%20Data%20QA-3c3242?style=flat-square)
 ![Stack](https://img.shields.io/badge/Stack-Google%20Apps%20Script%20%7C%20HTML5%2FCSS3%2FJS%20%7C%20PWA-6b21a8?style=flat-square)
+
+### <img src="assets/icons/TU_ICONO_1.svg" width="36" height="36" align="absmiddle" alt="Auto Cuidado" /> 1. Auto Cuidado
+### <img src="assets/icons/TU_ICONO_2.svg" width="36" height="36" align="absmiddle" alt="Bienestar en el Hogar" /> 2. Bienestar en el Hogar
+### <img src="assets/icons/TU_ICONO_3.svg" width="36" height="36" align="absmiddle" alt="Auto Capacitación" /> 3. Auto Capacitación
 
 > **Proyectos Personales** .1. Auto Cuidado
 ###  2. Bienestar en el Hogar
