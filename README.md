@@ -70,14 +70,22 @@ AQUÍ SE MOSTRARÍA GIF DEMO
   <img src="assets/Flujo-Eco-Janos-y-Autocapacitación.jpeg" width="80%" alt="Metodología de Trabajo - Ecosistema JANOS" />
 </p>
 
-> *Hay términos y herramientas en estos proyectos que todavía estoy aprendiendo. Los incluyo solo como para comunicar las ideas de forma clara sin embargo sigo  abierta para seguir descubriéndolos con la práctica.*
+> *Hay términos y herramientas en estos proyectos que todavía estoy aprendiendo.Los incluyo solo para comunicar las ideas de forma clara; sin embargo, sigo abierta*
 >
 ---
 <p align="center">
   <img src="assets/Aprender-Agradecer.jpeg" width="50%" alt="Motivación y Necesidad - Ecosistema JANOS" />
 </p>
-**Agradecimientos**
-<img src="assets/bullet-engrane.png" width="20" height="20" align="absmiddle" alt="Bullet personalizado" /> Sin duda algo que agradecer son las experiencias laborales que me han permitido formarme como Business Anlyst, Product Owner con experiencia en QA ya que sin la confianza ni colaboración del equipo (negocio, desarrollo, arquitectura, infraestructura así como todas las áreas y personas relacionadas) no se puede construir soluciones que aportan valor al área solicitante y a la Institución.
-<img src="assets/bullet-engrane.png" width="20" height="20" align="absmiddle" alt="Bullet personalizado" /> Gracias a los creadores de las IA´s y en el caso particular de estos proyectos a Gemini por que hemos co-creado estas herramientas que me han permitido:
-**Aprendizajes**
+
+### Agradecimientos
+
+<img src="assets/bullet-engrane.png" width="22" height="22" align="absmiddle" alt="bullet" /> Agradezco profundamente las experiencias laborales que me han permitido formarme como Business Analyst y Product Owner con base en QA. Sin la confianza y colaboración de cada equipo —negocio, desarrollo, arquitectura, infraestructura y demás áreas involucradas— no es posible construir soluciones que realmente aporten valor a la institución y a sus clientes.
+
+<img src="assets/bullet-engrane.png" width="22" height="22" align="absmiddle" alt="bullet" /> Gracias también a quienes crean y comparten herramientas de Inteligencia Artificial —y en particular a Gemini en estos proyectos—, por facilitar un espacio de co-creación que me ha permitido seguir aprendiendo y convertir ideas en soluciones prácticas.
+
+### Aprendizajes
+
+<img src="assets/bullet-engrane.png" width="22" height="22" align="absmiddle" alt="bullet" /> **Empatía técnica al depurar errores:** Enfrentarme a fallas donde la causa no era evidente —investigando e iterando ideas junto con la IA— me ayudó a entender mejor el trabajo de desarrollo: aunque los lenguajes y navegadores arrojan pistas, encontrar un error de lógica requiere revisar con calma, formular hipótesis e ir descartando paso a paso.
+
+<img src="assets/bullet-engrane.png" width="22" height="22" align="absmiddle" alt="bullet" /> **Enfoque en lo que aporta valor:** Construir estos proyectos me confirmó que siempre hay más por aprender y mejorar cuando el tiempo y la energía se enfocan en resolver problemas reales con curiosidad y criterio propio.
 
