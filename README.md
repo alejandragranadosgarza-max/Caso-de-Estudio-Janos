@@ -66,57 +66,10 @@ AQUÍ SE MOSTRARÍA GIF DEMO
 
 ### Diagrama funcional de Eco-Janos y AutoCapacitación
 
-```mermaid
-flowchart LR
-    subgraph Frontend ["Capa de Presentacion (Valor para el Usuario)"]
-        UI1["App Janos Responsiva<br/>Uso facil en celular y PC"]
-        M1["1. Auto Cuidado<br/>Seguimiento clinico y analisis<br/>de hierro para decisiones medicas"]
-        M2["2. Administracion del Hogar<br/>Menus, prevision de estudios<br/>y control de pagos sin recargos"]
-        M3["3. Auto Capacitacion (PWA)<br/>Entrenamiento modular instalable<br/>(BABOK, ISTQB, Scrum, UX/UI)"]
-        UI1 --> M1
-        UI1 --> M2
-    end
+<p align="center">
+  <img src="assets/Flujo-Eco-Janos-y-Autocapacitación.jpeg" width="50%" alt="Metodología de Trabajo - Ecosistema JANOS" />
+</p>
 
-    subgraph Logic ["Capa de Logica e IA (Reglas y Calidad)"]
-        VAL["Validaciones QA en Origen<br/>Evita errores y datos mezclados"]
-        GAS["Google Apps Script<br/>Automatiza flujos y calculos"]
-        IA["Asistencia con IA<br/>Analisis de patrones y sugerencias"]
-        M1 --> VAL
-        M2 --> VAL
-        VAL --> GAS
-        GAS <--> IA
-    end
-
-    subgraph Data ["Capa de Persistencia (Datos Ordenados)"]
-        DB1[("DB 1: Expediente Clinico<br/>(Google Sheets)<br/>Ciclo, estudios, signos y sintomas")]
-        DB2[("DB 2: Administracion del Hogar<br/>(Google Sheets)<br/>Menus, servicios y presupuestos")]
-        DB3[("DB 3: Bancos de Estudio<br/>Archivos JS modulares + Cache local")]
-        GAS <--> DB1
-        GAS <--> DB2
-        M3 <--> DB3
-    end
-
-    subgraph Legend ["Leyenda de siglas"]
-        L1["<b>PWA:</b> Progressive Web App (web instalable que funciona sin conexion)<br/><b>QA:</b> Quality Assurance (aseguramiento de calidad y validacion de datos)<br/><b>IA:</b> Inteligencia Artificial &nbsp;|&nbsp; <b>DB:</b> Base de Datos &nbsp;|&nbsp; <b>JS:</b> JavaScript (logica interactiva)"]
-    end
-
-    %% Paleta de colores personalizada
-    classDef uiStyle fill:#3c3242,stroke:#995074,stroke-width:2px,color:#FFFFFF
-    classDef logicStyle fill:#995074,stroke:#3c3242,stroke-width:2px,color:#FFFFFF
-    classDef dbStyle fill:#f5eef3,stroke:#995074,stroke-width:2px,color:#3c3242
-    classDef legendStyle fill:#ffffff,stroke:#c9a7ba,stroke-width:1px,color:#3c3242
-
-    class UI1,M1,M2,M3 uiStyle
-    class GAS,VAL,IA logicStyle
-    class DB1,DB2,DB3 dbStyle
-    class L1 legendStyle
-
-    style Frontend fill:#f5eef3,stroke:#3c3242,stroke-width:1px,color:#3c3242
-    style Logic fill:#efe7ee,stroke:#995074,stroke-width:1px,color:#3c3242
-    style Data fill:#ffffff,stroke:#3c3242,stroke-width:1px,color:#3c3242
-    style Legend fill:#faf7f9,stroke:#c9a7ba,stroke-width:1px,stroke-dasharray: 4 4,color:#3c3242
-```
----
 > *Hay términos y herramientas en este proyecto que todavía estoy aprendiendo. Los incluyo solo cuando ya entiendo para qué sirven, y dejo el resto abierto para seguir descubriéndolos con la práctica.*
 >
 ---
