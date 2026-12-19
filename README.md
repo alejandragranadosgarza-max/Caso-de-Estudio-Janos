@@ -38,53 +38,38 @@ Cada mejora que hago o cada nueva funcionalidad en alguno de estos tres módulos
 > *Hay términos y herramientas en este proyecto que todavía estoy aprendiendo. Los incluyo solo cuando ya entiendo para qué sirven, y dejo el resto abierto para seguir descubriéndolos con la práctica.*
 >
 ---
-
 <p align="center">
   <img src="assets/Mis-proyectos.jpeg" width="50%" alt="Mis proyectos - Ecosistema JANOS" />
 </p>
 
+## Eco-Janos — Bienestar y Gestión Basada en Datos
+
+**Eco-Janos** integra dos áreas de la vida diaria que se retroalimentan entre sí para facilitar decisiones informadas con el médico tratante y evitar fricciones en la operación del hogar:
+
 ### <img src="assets/icons/salud-bienestar.svg" width="38" height="38" align="absmiddle" alt="Auto Cuidado" /> 1. Auto Cuidado
-Seguimiento oportuno de los niveles de hemoglobina y ferritina, con alertas para identificar si bajan y recomendaciones prácticas para apoyar el tratamiento de hierro.
+Centraliza el seguimiento clínico para convertir datos dispersos en información accionable: integra el **registro del ciclo menstrual, comidas, signos vitales y síntomas** junto con un módulo de **estadísticas** que grafica la evolución de estudios de *biometría hemática* y *ferritina*. Además, genera un análisis narrativo del ciclo previo para respaldar las decisiones médicas y ajustar el tratamiento de hierro, la alimentación y las vitaminas esenciales para la producción de glóbulos rojos.
 
-### <img src="assets/icons/finanzas-presupuesto.svg" width="38" height="38" align="absmiddle" alt="Bienestar en el Hogar" /> 2. Bienestar en el Hogar
-Organización práctica de la nutrición diaria para contemplar alimentos nutritivos y con hierro de fácil absorción, así como sugerencias para aprovechar mejor el hierro no hemo. Adicionalmente, en otros módulos se da seguimiento a las fechas de pago de servicios y presupuestos del hogar.
+<p align="center">
+  <img src="assets/demo-autocuidado.gif" width="240" alt="Demo Auto Cuidado" />
+</p>
 
-### <img src="assets/icons/capacitacion.svg" width="38" height="38" align="absmiddle" alt="Auto Capacitación" /> 3. Auto Capacitación
-Espacio propio para practicar y reforzar temas de análisis de negocio, pruebas y formas de trabajo en proyectos de tecnología, a fin de mantenerme actualizada.
+### <img src="assets/icons/finanzas-presupuesto.svg" width="38" height="38" align="absmiddle" alt="Administración del Hogar" /> 2. Administración del Hogar
+Conecta la planeación de la salud con la estabilidad financiera diaria. Reúne la **gestión de menús mensuales** alineados a los requerimientos nutricionales, el **control de presupuestos** —asegurando previsión para estudios clínicos mensuales como la biometría hemática— y el **seguimiento de fechas de pago de servicios** para evitar recargos y olvidos.
 
----
----
-
-| Auto Cuidado | Bienestar en el Hogar | Auto Capacitación (PWA) |
-| :---: | :---: | :---: |
-| <img src="assets/demo-autocuidado.gif" width="240" alt="Demo Auto Cuidado" /> | <img src="assets/demo-hogar.gif" width="240" alt="Demo Bienestar en el Hogar" /> | <img src="assets/demo-capacitacion.gif" width="240" alt="Demo Auto Capacitación" /> |
-| *Monitoreo clínico y análisis de nutrientes.* | *Control de servicios, presupuestos y menús.* | *Entrenamiento modular e intentos.* |
-
-## 🧩 2. Los Tres Pilares del Ecosistema
-
-### 1. 🩺 Auto Cuidado (Salud Clínica y Nutrientes)
-- **Seguimiento de anemia ferropénica:** Registro estructurado de estudios de laboratorio (hemoglobina y ferritina) para comparar tendencias en el tiempo.
-- **Análisis de nutrientes (diario y mensual):** Cruce de alimentos consumidos contra el aporte nutricional diario y acumulado por mes, facilitando decisiones informadas junto con el seguimiento médico.
-- **Bitácora contextual:** Registro por fecha/hora de comidas, suplementos, signos vitales y síntomas para detectar patrones.
-
-### 2. 🏠 Bienestar en el Hogar (Nutrición y Finanzas)
-- **Nutrición y menús:** Planeación de comidas semanales alineadas a los ingredientes disponibles, preferencias y restricciones clínicas.
-- **Seguimiento de pago de servicios:** Control de fechas de corte, recordatorios de vencimiento y estados de pago para evitar recargos.
-- **Presupuestos:** Registro y prorrateo automático de ingresos y gastos fijos/variables del hogar.
-
-### 3. 🎓 Auto Capacitación (Desarrollo Profesional BA / PO / QA)
-- **Plataforma Modular PWA:** Aplicación web instalable en móvil y escritorio con bancos de preguntas independientes por disciplina (Testing ISTQB v4.0, Business Analysis BABOK v3, Scrum, UX/UI y Conceptos Técnicos).
-- **Entrenamiento adaptativo:** Barajado aleatorio de reactivos y opciones, marcador de intentos (1er chance, 2do chance, 3+ chances y pendientes) y rondas focalizadas de repaso.
-- **Laboratorio Técnico:** Espacios dedicados a ingeniería de requerimientos, validación de criterios de aceptación y pruebas de reglas de negocio.
+<p align="center">
+  <img src="assets/demo-hogar.gif" width="240" alt="Demo Administración del Hogar" />
+</p>
 
 ---
+
+### Diagrama funcional de Eco-Janos
 
 ```mermaid
 flowchart LR
     subgraph Frontend ["Capa de Presentacion (Web Apps / PWA)"]
         UI1["App Janos Responsiva"]
         M1["1. Auto Cuidado<br/>Anemia, Hemoglobina, Ferritina<br/>y Nutrientes Diario/Mensual"]
-        M2["2. Bienestar en el Hogar<br/>Nutricion, Servicios y Presupuestos"]
+        M2["2. Administracion del Hogar<br/>Nutricion, Servicios y Presupuestos"]
         M3["3. Auto Capacitacion<br/>PWA Modular HTML5/CSS3/JS"]
         UI1 --> M1
         UI1 --> M2
@@ -102,7 +87,7 @@ flowchart LR
 
     subgraph Data ["Capa de Persistencia (Bases de Datos)"]
         DB1[("DB 1: Expediente Clinico<br/>(Google Sheets)<br/>Laboratorios, Nutrientes, Signos")]
-        DB2[("DB 2: Bienestar en el Hogar<br/>(Google Sheets)<br/>Menus, Servicios, Presupuestos")]
+        DB2[("DB 2: Administracion del Hogar<br/>(Google Sheets)<br/>Menus, Servicios, Presupuestos")]
         DB3[("DB 3: Bancos de Estudio<br/>Archivos .js Modulares + Local/Cache")]
         GAS <--> DB1
         GAS <--> DB2
@@ -123,6 +108,15 @@ flowchart LR
     style Data fill:#ffffff,stroke:#3c3242,stroke-width:1px,color:#3c3242
 ```
 ---
+
+**Capacitación continúa**. Aplicación modular de entrenamiento diseñada para mantener criterios actualizados en distintas disciplinas de producto y tecnología. Incluye bancos de práctica basados en estándares de referencia (BABOK v3 para Business Analysis e ISTQB® CTFL v4.0 para Testing), complementados con temas de Scrum, UX/UI y conceptos técnicos. Su objetivo de negocio es claro: integrar la visión de cada rol desde el inicio para redactar requerimientos más completos, realistas y orientados a la calidad.
+
+### <img src="assets/icons/capacitacion.svg" width="38" height="38" align="absmiddle" alt="Auto Capacitación" /> **3. Auto Capacitación**
+<img src="assets/demo-capacitacion.gif" width="240" alt="Demo Auto Capacitación" /> AQUÍ SE MOSTRARÍA GIF DEMO
+
+---
+
+
 ## 🔍 4. Ejecución por Disciplina
 
 ### 📋 Business Analysis (BA)
