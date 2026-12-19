@@ -74,10 +74,10 @@ AQUÍ SE MOSTRARÍA GIF DEMO
 >
 ---
 <p align="center">
-  <img src="assets/Aprender-Agradecer.jpeg" width="50%" alt="Motivación y Necesidad - Ecosistema JANOS" />bullet-engrane
+  <img src="assets/Aprender-Agradecer.jpeg" width="50%" alt="Motivación y Necesidad - Ecosistema JANOS" />
 </p>
-**Agradecimientos**.  Sin duda algo que agradecer son las experiencias laborales que me han permitido formarme como Business Anlyst, Product Owner con experiencia en QA ya que sin la confianza ni colaboración del equipo (negocio, desarrollo, arquitectura, infraestructura así como todas las áreas y personas relacionadas) no se puede construir soluciones que aportan valor al área solicitante y a la Institución.
-Construir este ecosistema de inicio a fin me ha permitido enfrentar limitaciones reales de los entornos de desarrollo:
-- **Contratos de datos antes de la UI:** Congelar la estructura de campos y rangos con nombre antes de modificar pantallas reduce retrabajos y errores en producción.
-- **Gestión de caché y PWA:** Resolver problemas de actualización en navegadores móviles (Service Worker, `manifest.json` y versionado de caché) fortaleció mi criterio para definir pruebas de despliegue.
-- **Modularización y criterios de aceptación:** Separar dominios funcionales y redactar checklists previos antes de codificar mejora la calidad y facilita el trabajo colaborativo con equipos de ingeniería.
+**Agradecimientos**
+<img src="assets/bullet-engrane.png" width="20" height="20" align="absmiddle" alt="Bullet personalizado" /> Sin duda algo que agradecer son las experiencias laborales que me han permitido formarme como Business Anlyst, Product Owner con experiencia en QA ya que sin la confianza ni colaboración del equipo (negocio, desarrollo, arquitectura, infraestructura así como todas las áreas y personas relacionadas) no se puede construir soluciones que aportan valor al área solicitante y a la Institución.
+<img src="assets/bullet-engrane.png" width="20" height="20" align="absmiddle" alt="Bullet personalizado" /> Gracias a los creadores de las IA´s y en el caso particular de estos proyectos a Gemini por que hemos co-creado estas herramientas que me han permitido:
+**Aprendizajes**
+
