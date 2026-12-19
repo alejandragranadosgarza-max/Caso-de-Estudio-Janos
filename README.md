@@ -3,11 +3,45 @@
 ![Estado](https://img.shields.io/badge/Estado-En%20Aprendizaje%20y%20Evoluci%C3%B3n-995074?style=flat-square)
 ![Enfoque](https://img.shields.io/badge/Metodolog%C3%ADa-Reglas%20%7C%20Validaci%C3%B3n%20%7C%20Mejora%20Continua-3c3242?style=flat-square)
 
-> **Resumen:** Este espacio documenta cómo estoy construyendo tres herramientas prácticas para mi día a día apoyándome en Inteligencia Artificial y otras tecnologías (Apps Script con Google Sheets). No busca mostrar conocimiento experto ni perfección técnica en desarrollo, sino cómo trabajo ante retos reales y necesidades: definiendo qué necesito, estableciendo objetivos, priorizando funcionalidades e investigando lo desconocido en temas tan variados como salud, finanzas personales y el reforzamiento de conceptos clave para mis roles de Product Owner, BA y QA, además del aprendizaje continuo y fascinante al enfrentarme con bugs.
+> **Resumen:** Este espacio documenta cómo estoy construyendo tres herramientas prácticas para mi día a día apoyándome en Inteligencia Artificial y otras tecnologías (Apps Script con Google Sheets). No busca mostrar conocimiento experto ni perfección técnica en desarrollo, sino cómo trabajo ante retos reales y necesidades: definiendo qué necesito, estableciendo objetivos, priorizando funcionalidades e investigando lo desconocido en temas tan variados como salud, finanzas personales y el reforzamiento de conceptos clave para mis roles de Product Owner, BA y QA, además del aprendizaje continuo al enfrentarme con bugs.
 >
-> A continuación muestro un resumen de cuáles son estos desarrollos, conocimientos y metodología aplicada, así como los valiosos aprendizajes.
+> A continuación podrás encontrar: ¿Qué me llevó a desarrollar estas aplicaciones? es decir: La Motivación / Necesidad, Mi metodología de trabajo, Demo de mis aplicaciones y Aprendizajes y si duda Agradecimientos.
 > 
 ---
+<p align="center">
+  <img src="assets/Motivacion.jpeg" width="50%" alt="Motivación y Necesidad - Ecosistema JANOS" />
+</p>
+
+Llevar el seguimiento de estudios clínicos perdidos en el correo, recordar fechas de vencimiento y controlar los gastos del hogar en el día a día era un caos difícil de sostener. En lugar de esperar a saberlo todo para empezar, decidí apoyarme en la IA para construir paso a paso —pero sin delegar mi criterio— herramientas prácticas que me permitieran dar un seguimiento puntual y tomar decisiones informadas para mi autocuidado y el bienestar de mi casa.
+
+Al aplicar mis conocimientos de Análisis, Producto y QA en estos proyectos propios, el verdadero reto no ha sido solo que algo funcione, sino seguir poniendo en práctica cuatro principios:
+
+1. **Entender qué necesito** primero antes de pedir cambios o pantallas.
+2. **Definir reglas claras** para que la información se guarde bien y no se mezcle.
+3. **Validar lo que me entrega la herramienta contra la realidad** si algo no cuadra, se revisa y se corrige.
+4. **Saber qué investigar, qué preguntar y a quién pedir ayuda** cuando aparece un concepto o un error que todavía no domino.
+---
+
+<p align="center">
+  <img src="assets/Met-trabajo.jpeg" width="50%" alt="Metodología de Trabajo - Ecosistema JANOS" />
+</p>
+
+Cada mejora que hago o cada nueva funcionalidad en alguno de estos tres módulos sigue un ciclo simple de co - creación con herramientas de IA:
+
+1. **Partir de un problema real:** ¿Qué necesito resolver hoy y qué no me aporta valor por ahora?
+2. **Aterrizar reglas antes de mover cosas:** Decidir qué datos entran, cuáles son obligatorios y qué no debería cambiar.
+3. **Revisar factibilidad con la IA:** Es decir validar si la idea que tengo en mente se puede atender técnicamente como me la estoy imaginando o es necesario hacer ajustes que nos lleve a resolver el problema o eficientar algún proceso.
+4. **Avanzar en pasos cortos:** Probar un cambio a la vez para saber exactamente qué funcionó y qué falló.
+5. **Cuestionar y validar:** Revisar si el resultado coincide con lo que pasa en la vida real; si no, replantear la pregunta.
+6. **Documentar para aprender:** Anotar qué salió mal y por qué, para entender el concepto cuando lo vuelva a ver.
+
+> *Hay términos y herramientas en este proyecto que todavía estoy aprendiendo. Los incluyo solo cuando ya entiendo para qué sirven, y dejo el resto abierto para seguir descubriéndolos con la práctica.*
+>
+---
+
+<p align="center">
+  <img src="assets/Mis-proyectos.jpeg" width="50%" alt="Mis proyectos - Ecosistema JANOS" />
+</p>
 
 ### <img src="assets/icons/salud-bienestar.svg" width="38" height="38" align="absmiddle" alt="Auto Cuidado" /> 1. Auto Cuidado
 Seguimiento oportuno de los niveles de hemoglobina y ferritina, con alertas para identificar si bajan y recomendaciones prácticas para apoyar el tratamiento de hierro.
@@ -19,46 +53,12 @@ Organización práctica de la nutrición diaria para contemplar alimentos nutrit
 Espacio propio para practicar y reforzar temas de análisis de negocio, pruebas y formas de trabajo en proyectos de tecnología, a fin de mantenerme actualizada.
 
 ---
-
-<p align="center">
-  <img src="assets/Motivacion.jpeg" width="50%" alt="Motivación y Necesidad - Ecosistema JANOS" />
-</p>
-
-Necesitaba ordenar información importante que normalmente se dispersa en notas sueltas o archivos difíciles de revisar desde el celular: salud, gastos del hogar y estudio.
-
-En lugar de esperar a saberlo todo para empezar, decidí usar la IA como apoyo para construir paso a paso —**pero sin delegar mi criterio**—. El verdadero reto no ha sido solo que algo funcione, sino aprender a:
-- **Entender qué necesito primero** antes de pedir cambios o pantallas.
-- **Definir reglas claras** para que la información se guarde bien y no se mezcle.
-- **Validar lo que me entrega la herramienta** contra la realidad (si algo no cuadra, se revisa y se corrige).
-- **Saber qué investigar, qué preguntar y a quién pedir ayuda** cuando aparece un concepto o un error que todavía no domino.
-
 ---
 
-<p align="center">
-  <img src="assets/Met_trabajo.jpeg" width="50%" alt="Motivación y Necesidad - Ecosistema JANOS" />
-</p>
-
-Cada mejora que hago en estos tres módulos sigue un ciclo simple de co - creación con herramientas de IA:
-
-1. **Partir de un problema real:** ¿Qué necesito resolver hoy y qué no me aporta valor por ahora?
-2. **Aterrizar reglas antes de mover cosas:** Decidir qué datos entran, cuáles son obligatorios y qué no debería cambiar.
-3. **Avanzar en pasos cortos:** Probar un cambio a la vez para saber exactamente qué funcionó y qué falló.
-4. **Cuestionar y validar:** Revisar si el resultado coincide con lo que pasa en la vida real; si no, replantear la pregunta.
-5. **Documentar para aprender:** Anotar qué salió mal y por qué, para entender el concepto cuando lo vuelva a ver.
-
-> *Hay términos y herramientas en este proyecto que todavía estoy aprendiendo. Los incluyo solo cuando ya entiendo para qué sirven, y dejo el resto abierto para seguir descubriéndolos con la práctica.*
----
-
-## 🎯 1. El Problema y la Motivación (Visión PO)
-
-La gestión cotidiana de la salud, la economía doméstica y la capacitación profesional suele fragmentarse en notas sueltas, hojas de cálculo manuales y archivos dispersos difíciles de operar desde el celular:
-- **En Auto Cuidado:** El seguimiento aislado de estudios clínicos (hemoglobina y ferritina), síntomas y comidas dificulta correlacionar qué nutrientes se consumen día a día y mes a mes frente a una condición de anemia ferropénica.
-- **En Bienestar en el Hogar:** El control manual de fechas de corte de servicios, presupuestos y planeación de menús acordes a restricciones médicas genera fricción operativa y riesgo de recargos.
-- **En Auto Capacitación:** La preparación en estándares como ISTQB v4.0, BABOK v3, Scrum y UX/UI requiere práctica activa, retroalimentación por intentos y trazabilidad de progreso.
-
-**Objetivo del Ecosistema:** Integrar los tres dominios en una experiencia móvil intuitiva, desacoplada y libre de errores de captura, apoyada en Inteligencia Artificial para el análisis de patrones y recomendaciones accionables.
-
----
+| Auto Cuidado | Bienestar en el Hogar | Auto Capacitación (PWA) |
+| :---: | :---: | :---: |
+| <img src="assets/demo-autocuidado.gif" width="240" alt="Demo Auto Cuidado" /> | <img src="assets/demo-hogar.gif" width="240" alt="Demo Bienestar en el Hogar" /> | <img src="assets/demo-capacitacion.gif" width="240" alt="Demo Auto Capacitación" /> |
+| *Monitoreo clínico y análisis de nutrientes.* | *Control de servicios, presupuestos y menús.* | *Entrenamiento modular e intentos.* |
 
 ## 🧩 2. Los Tres Pilares del Ecosistema
 
