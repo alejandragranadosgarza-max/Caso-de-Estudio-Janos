@@ -67,10 +67,10 @@ AQUÍ SE MOSTRARÍA GIF DEMO
 ### Diagrama funcional de Eco-Janos y AutoCapacitación
 
 <p align="center">
-  <img src="assets/Flujo-Eco-Janos-y-Autocapacitación.jpeg" width="50%" alt="Metodología de Trabajo - Ecosistema JANOS" />
+  <img src="assets/Flujo-Eco-Janos-y-Autocapacitación.jpeg" width="80%" alt="Metodología de Trabajo - Ecosistema JANOS" />
 </p>
 
-> *Hay términos y herramientas en este proyecto que todavía estoy aprendiendo. Los incluyo solo cuando ya entiendo para qué sirven, y dejo el resto abierto para seguir descubriéndolos con la práctica.*
+> *Hay términos y herramientas en estos proyectos que todavía estoy aprendiendo. Los incluyo solo como para comunicar las ideas de forma clara sin embargo sigo  abierta para seguir descubriéndolos con la práctica.*
 >
 ---
 <p align="center">
