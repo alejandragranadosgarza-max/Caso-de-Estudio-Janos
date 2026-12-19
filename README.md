@@ -119,11 +119,11 @@ flowchart LR
 ---
 > *Hay términos y herramientas en este proyecto que todavía estoy aprendiendo. Los incluyo solo cuando ya entiendo para qué sirven, y dejo el resto abierto para seguir descubriéndolos con la práctica.*
 >
-
-
-## 💡 6. Aprendizajes Clave (Empatía Técnica)
-
-Construir este ecosistema de inicio a fin me permitió enfrentar limitaciones reales de los entornos de desarrollo:
+---
+<p align="center">
+  <img src="assets/Aprender-Agradecer.jpeg" width="50%" alt="Motivación y Necesidad - Ecosistema JANOS" />
+</p>
+Construir este ecosistema de inicio a fin me ha permitido enfrentar limitaciones reales de los entornos de desarrollo:
 - **Contratos de datos antes de la UI:** Congelar la estructura de campos y rangos con nombre antes de modificar pantallas reduce retrabajos y errores en producción.
 - **Gestión de caché y PWA:** Resolver problemas de actualización en navegadores móviles (Service Worker, `manifest.json` y versionado de caché) fortaleció mi criterio para definir pruebas de despliegue.
 - **Modularización y criterios de aceptación:** Separar dominios funcionales y redactar checklists previos antes de codificar mejora la calidad y facilita el trabajo colaborativo con equipos de ingeniería.
