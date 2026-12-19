@@ -46,9 +46,8 @@ Cada mejora que hago o cada nueva funcionalidad en alguno de estos tres módulos
 ### <img src="assets/icons/salud-bienestar.svg" width="38" height="38" align="absmiddle" alt="Auto Cuidado" /> 1. Auto Cuidado
 Centraliza el seguimiento clínico para convertir datos dispersos en información accionable: integra el **registro del ciclo menstrual, comidas, signos vitales y síntomas** junto con un módulo de **estadísticas** que grafica la evolución de estudios de *biometría hemática* y *ferritina*. Además, genera un análisis narrativo del ciclo previo para respaldar las decisiones médicas y ajustar el tratamiento de hierro, la alimentación y las vitaminas esenciales para la producción de glóbulos rojos.
 
-
 <p align="center">
-  <img src="assets/demo-auto-cuidado.gif" width="240" alt="Demo Auto Cuidado" />
+  <img src="assets/demo-autocuidado.gif" width="240" alt="Demo Auto Cuidado" />
 </p>
 
 ### <img src="assets/icons/finanzas-presupuesto.svg" width="38" height="38" align="absmiddle" alt="Administración del Hogar" /> 2. Administración del Hogar
