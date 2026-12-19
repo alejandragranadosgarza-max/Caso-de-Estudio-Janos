@@ -62,7 +62,9 @@ AQUÍ SE MOSTRARÍA GIF DEMO
 **Capacitación continua**. Aplicación modular de entrenamiento diseñada para mantener criterios actualizados en distintas disciplinas de producto y tecnología. Incluye bancos de práctica basados en estándares de referencia (BABOK v3 para Business Analysis e ISTQB® CTFL v4.0 para Testing), complementados con temas de Scrum, UX/UI y conceptos técnicos. Su objetivo de negocio es claro: integrar la visión de cada rol desde el inicio para redactar requerimientos más completos, realistas y orientados a la calidad.
 
 ### <img src="assets/icons/capacitacion.svg" width="38" height="38" align="absmiddle" alt="Auto Capacitación" /> **3. Auto Capacitación**
-<img src="assets/demo-capacitacion.gif" width="240" alt="Demo Auto Capacitación" /> AQUÍ SE MOSTRARÍA GIF DEMO
+<p align="center">
+  <img src="assets/demo-capacitacion.gif" width="240" alt="Demo AutoCapacitación" />
+</p>
 
 ### Diagrama funcional de Eco-Janos y AutoCapacitación
 
