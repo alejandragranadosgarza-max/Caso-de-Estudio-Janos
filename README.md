@@ -48,7 +48,7 @@ Centraliza el seguimiento clínico para convertir datos dispersos en informació
 
 
 <p align="center">
-  <img src="assets/demo-autocuidado.gif" width="240" alt="Demo Auto Cuidado" />
+  <img src="assets/demo-auto-cuidado.gif" width="240" alt="Demo Auto Cuidado" />
 </p>
 
 ### <img src="assets/icons/finanzas-presupuesto.svg" width="38" height="38" align="absmiddle" alt="Administración del Hogar" /> 2. Administración del Hogar
