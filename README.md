@@ -40,7 +40,7 @@ Cada mejora o nueva funcionalidad en estos módulos sigue un ciclo estructurado 
     
 ---
 <p align="center">
-  <img src="assets/Mis-proyectos.jpeg" width="50%" alt="Mis proyectos - Ecosistema JANOS" />
+  <img src="assets/Mis-proyectos.jpg" width="50%" alt="Mis proyectos - Ecosistema JANOS" />
 </p>
 
 
