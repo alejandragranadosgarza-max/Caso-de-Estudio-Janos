@@ -26,13 +26,17 @@ Al aplicar mis conocimientos de Análisis, Producto y QA en estos proyectos prop
 
 Cada mejora o nueva funcionalidad en estos módulos sigue un ciclo estructurado de co-creación con herramientas de IA:
 
-1. **Partir de un problema real:** ¿Qué necesito resolver hoy y qué no aporta valor en esta etapa?
-2. **Aterrizar reglas antes de construir:** Definir qué datos entran, cuáles son obligatorios y qué validaciones protegen la integridad de la información.
-3. **Revisar factibilidad técnica con la IA:** Validar si la solución imaginada es viable tal como se plantea o si requiere ajustes para hacer más eficiente el proceso.
-4. **Avanzar en incrementos cortos:** Probar un cambio a la vez para aislar exactamente qué funcionó y qué falló.
-5. **Cuestionar y validar (QA):** Contrastar el resultado contra escenarios reales; si hay inconsistencias, replantear la lógica.
-6. **Documentar para aprender:** Registrar qué falló y por qué, para capitalizar el aprendizaje en futuras iteraciones.
-   
+1. **Idea / Necesidad:** Partir de un problema real e identificar qué necesito resolver hoy y qué no aporta valor en esta etapa.
+2. **Factibilidad con IA:** Validar si la solución imaginada es técnicamente viable con las herramientas disponibles o si requiere ajustes para hacer más eficiente el proceso.
+3. **Objetivos y Criterios (PO):** Definir la estrategia del producto, el alcance mínimo viable y los criterios de éxito antes de construir.
+4. **Requerimientos (FN/NFN):** Aterrizar especificaciones funcionales y no funcionales, definiendo entradas, salidas, datos obligatorios y reglas que protejan la integridad de la información.
+5. **Investigación Conjunta:** Combinar la síntesis de la IA con revisión de documentación para resolver dudas técnicas o de negocio antes de pasar a construcción.
+6. **Desarrollo (Código e IA):** Avanzar en incrementos cortos mediante prompts estructurados, construyendo un cambio a la vez para mantener el control de cada ajuste.
+7. **Validación & QA:** Diseñar casos de prueba y reglas de verificación para contrastar lo construido contra escenarios reales.
+8. **Corrección de Errores:** Depurar fallas de forma colaborativa con la IA, aislando variables para encontrar la causa raíz cuando algo no cuadra.
+9. **Evaluación de Objetivos:** Verificar si el resultado cumple con las metas planteadas y resuelve el problema real en el día a día.
+10. **Mejora Continua:** Documentar qué falló, por qué ocurrió y qué se aprendió, capitalizando ese conocimiento para iniciar el siguiente ciclo iterativo.
+    
 ---
 <p align="center">
   <img src="assets/Mis-proyectos.jpeg" width="50%" alt="Mis proyectos - Ecosistema JANOS" />
