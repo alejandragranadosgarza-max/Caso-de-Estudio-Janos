@@ -4,11 +4,12 @@
 ![Enfoque](https://img.shields.io/badge/Metodolog%C3%ADa-Reglas%20%7C%20Validaci%C3%B3n%20%7C%20Mejora%20Continua-3c3242?style=flat-square)
 
 💡 **Guía rápida de lectura:** ¿Tienes poco tiempo? Recorre los banners visuales de cada sección para conocer la historia completa en menos de un minuto. Si buscas profundizar en mi criterio de negocio, análisis y validación, te invito a leer el detalle de cada bloque.
+
 **Resumen:** Este espacio documenta cómo construyo tres herramientas prácticas para mi día a día apoyándome en Inteligencia Artificial y tecnologías accesibles (Apps Script con Google Sheets). El objetivo no es mostrar desarrollo de software experto, sino evidenciar cómo abordo problemas reales desde la visión de Product Owner, Business Analyst y QA: definiendo necesidades, estableciendo reglas de negocio, priorizando funcionalidades, validando resultados y gestionando la resolución de errores.
 > 
 ---
 <p align="center">
-  <img src="assets/Motivacion.jpeg" width="50%" alt="Motivación y Necesidad - Ecosistema JANOS" />
+  <img src="assets/Motivacion.jpg" width="50%" alt="Motivación y Necesidad - Ecosistema JANOS" />
 </p>
 
 Llevar el seguimiento de estudios clínicos dispersos, recordar fechas de vencimiento y controlar los gastos del hogar en el día a día era un proceso manual difícil de sostener. En lugar de esperar a dominar herramientas técnicas complejas para empezar, decidí apoyarme en la IA para construir paso a paso —sin delegar mi criterio— soluciones prácticas que me permitieran dar seguimiento puntual y tomar decisiones informadas para mi autocuidado y la operación de mi casa.
