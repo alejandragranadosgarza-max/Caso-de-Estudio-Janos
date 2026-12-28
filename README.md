@@ -44,7 +44,7 @@ Cada mejora o nueva funcionalidad en estos módulos sigue un ciclo estructurado 
 </p>
 
 
-**Eco-Janos — Bienestar y Gestión Basada en Datos**
+**Eco-Janos — Bienestar, Gestión Basada en Datos y Beta**
 
 Eco-Janos integra dos áreas de la vida diaria que se retroalimentan entre sí para facilitar decisiones informadas de salud y evitar fricciones en la administración del hogar:
 
@@ -64,6 +64,11 @@ Conecta la planeación del bienestar con la estabilidad financiera diaria. Reún
   <img src="assets/demo-hogar.gif" width="240" alt="Demo Administración del Hogar" />
 </p>
 
+### <img src="assets/icons/beta-icon.svg" width="38" height="38" align="absmiddle" alt="Administración del Hogar" /> **3. Asistente Virtual Proactivo ("Beta")**
+
+• Acompañamiento y Hábitos: Bot conversacional impulsado por Gemini (operando en Telegram y en la App) que envía recordatorios contextuales para registrar comidas (desayuno, comida, cena), hidratación, toma de signos vitales preventivos y fechas próximas de estudios clínicos.
+• Prevención de Riesgos (Reglas de Negocio): Cruza la información de los menús diarios y mensuales contra restricciones personales para alertar proactivamente si algún ingrediente puede detonar irritación, inflamación o malestar gástrico.
+• Validación Funcional del Bot (QA): Diseño y ejecución de pruebas cualitativas para verificar que el asistente mantenga el contexto del historial, interprete intenciones correctamente, respete las reglas de negocio y no emita respuestas incorrectas o alucinaciones ante distintas formas de redacción.
 
 ### <img src="assets/icons/capacitacion.svg" width="38" height="38" align="absmiddle" alt="Auto Capacitación" /> **Auto Capacitación — Entrenamiento Continuo en Producto y Calidad**
 
