@@ -1,42 +1,27 @@
-<svg xmlns="http://w3.org" viewBox="0 0 200 200" width="200" height="200">
-  <!-- Fondo cuadrado redondeado igual a tu referencia -->
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
   <rect x="10" y="10" width="180" height="180" rx="42" fill="#FAF6F2" stroke="#9B7E6B" stroke-width="3.5"/>
 
-  <!-- Hojas de betabel en la parte superior (funcionando como antenas modernas) -->
   <g stroke="#9B7E6B" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-    <!-- Hoja izquierda -->
     <path d="M96 58 C86 44, 68 38, 66 50 C64 60, 82 62, 96 58 Z" fill="#DCE8E2"/>
-    <!-- Hoja derecha -->
     <path d="M104 58 C114 44, 132 38, 134 50 C136 60, 118 62, 104 58 Z" fill="#DCE8E2"/>
-    <!-- Tallo central / antena -->
     <line x1="100" y1="58" x2="100" y2="36"/>
     <circle cx="100" cy="33" r="4" fill="#F6DFD6"/>
   </g>
 
-  <!-- Bracitos modernos flotantes / minimalistas -->
   <path d="M53 102 C43 102, 41 114, 49 118" fill="none" stroke="#9B7E6B" stroke-width="3.5" stroke-linecap="round"/>
   <path d="M147 102 C157 102, 159 114, 151 118" fill="none" stroke="#9B7E6B" stroke-width="3.5" stroke-linecap="round"/>
 
-  <!-- Orejeras / Sensores laterales -->
   <rect x="48" y="92" width="8" height="22" rx="4" fill="#DCE8E2" stroke="#9B7E6B" stroke-width="3.5"/>
   <rect x="144" y="92" width="8" height="22" rx="4" fill="#DCE8E2" stroke="#9B7E6B" stroke-width="3.5"/>
 
-  <!-- Cuerpo/Cabeza del Robot con silueta de Betabel -->
-  <path d="M100 58 
-           C132 58, 146 78, 144 106 
-           C142 132, 118 148, 100 162 
-           C82 148, 58 132, 56 106 
-           C54 78, 68 58, 100 58 Z" 
-        fill="#F6DFD6" stroke="#9B7E6B" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M100 58 C132 58, 146 78, 144 106 C142 132, 118 148, 100 162 C82 148, 58 132, 56 106 C54 78, 68 58, 100 58 Z" fill="#F6DFD6" stroke="#9B7E6B" stroke-width="3.5" stroke-linejoin="round"/>
 
-  <!-- Visor moderno del robot -->
   <rect x="68" y="84" width="64" height="36" rx="18" fill="#FAF6F2" stroke="#9B7E6B" stroke-width="3"/>
 
-  <!-- Ojitos digitales y sonrisa amigable -->
   <circle cx="85" cy="100" r="3.8" fill="#9B7E6B"/>
   <circle cx="115" cy="100" r="3.8" fill="#9B7E6B"/>
   <path d="M94 106 Q100 112 106 106" fill="none" stroke="#9B7E6B" stroke-width="3" stroke-linecap="round"/>
 
-  <!-- Detalle de raíz sutil en la punta inferior -->
   <path d="M100 162 Q98 170 102 174" fill="none" stroke="#9B7E6B" stroke-width="3" stroke-linecap="round"/>
 </svg>
