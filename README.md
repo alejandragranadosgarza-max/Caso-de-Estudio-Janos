@@ -66,9 +66,8 @@ Conecta la planeación del bienestar con la estabilidad financiera diaria. Reún
 
 ### <img src="assets/icons/beta-icon.svg" width="38" height="38" align="absmiddle" alt="Asistente Beta" /> **3. Asistente Virtual Proactivo ("Beta")**
 
-• Acompañamiento y Hábitos: Bot conversacional impulsado por Gemini (operando en Telegram y en la App) que envía recordatorios contextuales para registrar comidas (desayuno, comida, cena), hidratación, toma de signos vitales preventivos y fechas próximas de estudios clínicos.
-• Prevención de Riesgos (Reglas de Negocio): Cruza la información de los menús diarios y mensuales contra restricciones personales para alertar proactivamente si algún ingrediente puede detonar irritación, inflamación o malestar gástrico.
-• Validación Funcional del Bot (QA): Diseño y ejecución de pruebas cualitativas para verificar que el asistente mantenga el contexto del historial, interprete intenciones correctamente, respete las reglas de negocio y no emita respuestas incorrectas o alucinaciones ante distintas formas de redacción.
+Ahora con Beta, es posible tener compañía en el autoCuidado de mis hábitos, Beta es un Bot conversacional impulsado por Gemini (operando en Telegram y en la App) que envía recordatorios contextuales para registrar comidas (desayuno, comida, cena), hidratación, toma de signos vitales preventivos y fechas próximas de estudios clínicos.
+Cruza la información de los menús diarios y mensuales contra restricciones personales para alertar proactivamente si algún ingrediente puede detonar irritación, inflamación o malestar gástrico.
 
 ### <img src="assets/icons/capacitacion.svg" width="38" height="38" align="absmiddle" alt="Auto Capacitación" /> **Auto Capacitación — Entrenamiento Continuo en Producto y Calidad**
 
@@ -98,6 +97,8 @@ Su objetivo de negocio es integrar la visión de cada rol desde el inicio para r
 <img src="assets/bullet-engrane.png" width="22" height="22" align="absmiddle" alt="bullet" /> **Empatía técnica al depurar errores:** Enfrentarme a fallas donde la causa no era evidente —investigando e iterando hipótesis junto con la IA— fortaleció mi colaboración con desarrollo: encontrar un error de lógica exige analizar con calma, aislar variables y descartar escenarios paso a paso.
 
 <img src="assets/bullet-engrane.png" width="22" height="22" align="absmiddle" alt="bullet" /> **Enfoque en lo que aporta valor:** Construir estas herramientas confirmó que la tecnología es un medio; el verdadero impacto ocurre cuando el tiempo y la energía se enfocan en resolver problemas reales con curiosidad, estructura y criterio propio.
+
+<img src="assets/bullet-engrane.png" width="22" height="22" align="absmiddle" alt="bullet" />**Validación Funcional del Bot (QA):** Diseño y ejecución de pruebas cualitativas para verificar que el asistente mantenga el contexto del historial, interprete intenciones correctamente, respete las reglas de negocio y no emita respuestas incorrectas o alucinaciones ante distintas formas de redacción.
 
 ### Agradecimientos
 
