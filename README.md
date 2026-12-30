@@ -67,7 +67,11 @@ Conecta la planeación del bienestar con la estabilidad financiera diaria. Reún
 ### <img src="assets/icons/beta-icon.svg" width="38" height="38" align="absmiddle" alt="Asistente Beta" /> **3. Asistente Virtual Proactivo ("Beta")**
 
 Ahora con Beta, es posible tener compañía en el autoCuidado de mis hábitos, Beta es un Bot conversacional impulsado por Gemini (operando en Telegram y en la App) que envía recordatorios contextuales para registrar comidas (desayuno, comida, cena), hidratación, toma de signos vitales preventivos y fechas próximas de estudios clínicos.
-Cruza la información de los menús diarios y mensuales contra restricciones personales para alertar proactivamente si algún ingrediente puede detonar irritación, inflamación o malestar gástrico.
+Cruza la información de los menús diarios y mensuales contra restricciones personales para alertar proactivamente si algún ingrediente puede detonar irritación, inflamación o malestar gástrico. 
+
+<p align="center">
+  <img src="assets/demo-conversaBeta.gif" width="240" alt="Demo Conversación Exitosa Beta" />
+</p>
 
 ### <img src="assets/icons/capacitacion.svg" width="38" height="38" align="absmiddle" alt="Auto Capacitación" /> **Auto Capacitación — Entrenamiento Continuo en Producto y Calidad**
 
