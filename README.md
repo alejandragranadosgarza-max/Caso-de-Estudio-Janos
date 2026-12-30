@@ -64,10 +64,15 @@ Conecta la planeación del bienestar con la estabilidad financiera diaria. Reún
   <img src="assets/demo-hogar.gif" width="240" alt="Demo Administración del Hogar" />
 </p>
 
-### <img src="assets/icons/beta-icon.svg" width="38" height="38" align="absmiddle" alt="Asistente Beta" /> **3. Asistente Virtual Proactivo ("Beta")**
+### <img src="assets/icons/beta-icon.svg" width="38" height="38" align="absmiddle" alt="Asistente Beta" /> **3. Beta — Asistente Conversacional de Autocuidado y Hábitos (App & Telegram)**
 
-Ahora con Beta, es posible tener compañía en el autoCuidado de mis hábitos, Beta es un Bot conversacional impulsado por Gemini (operando en Telegram y en la App) que envía recordatorios contextuales para registrar comidas (desayuno, comida, cena), hidratación, toma de signos vitales preventivos y fechas próximas de estudios clínicos.
-Cruza la información de los menús diarios y mensuales contra restricciones personales para alertar proactivamente si algún ingrediente puede detonar irritación, inflamación o malestar gástrico. 
+Ahora con Beta, el seguimiento diario se convierte en una experiencia acompañada y conversacional. Impulsado por Gemini y operando de forma sincronizada en Telegram y en la Web App, Beta actúa como un asistente proactivo que:
+
+• Automatiza el registro diario: Captura mediante lenguaje natural comidas (desayuno, comida, cena y snacks), hidratación, síntomas, ciclo y signos vitales preventivos, enviando recordatorios contextuales según el momento del día.
+• Prevención nutricional inteligente: Cruza la información de los menús diarios y mensuales contra el historial clínico y restricciones personales para alertar proactivamente si algún ingrediente puede detonar irritación, inflamación o malestar gástrico.
+• Gestión de pendientes: Calcula fechas próximas de estudios clínicos y recuerda vencimientos de servicios del hogar (con candados estrictos de privacidad financiera), además de integrar un buzón de mejora continua.
+
+(Nota de evidencia: Para optimizar la carga visual, la demostración se presenta mediante secuencias de capturas divididas en dos escenarios: Flujo Exitoso y Caso Alterno / Manejo de Respaldo).
 
 <p align="center">
   <img src="assets/demo-conversaBeta.gif" width="240" alt="Demo Conversación Exitosa Beta" />
