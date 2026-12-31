@@ -75,7 +75,18 @@ Ahora con Beta, el seguimiento diario se convierte en una experiencia acompañad
 (Nota de evidencia: Para optimizar la carga visual, la demostración se presenta mediante secuencias de capturas divididas en dos escenarios: Flujo Exitoso y Caso Alterno / Manejo de Respaldo).
 
 <p align="center">
-  <img src="assets/demo-conversaBeta.gif" width="240" alt="Demo Conversación Exitosa Beta" />
+  <table>
+    <tr>
+      <td align="center">
+        <b>Flujo Exitoso</b><br>
+        <img src="assets/demo-conversaBeta.gif" width="230" alt="Demo Conversación Exitosa Beta" />
+      </td>
+      <td align="center">
+        <b>Caso Alterno (Respaldo)</b><br>
+        <img src="assets/demo-casoAlternoBeta.gif" width="230" alt="Demo Caso Alterno Beta" />
+      </td>
+    </tr>
+  </table>
 </p>
 
 ### <img src="assets/icons/capacitacion.svg" width="38" height="38" align="absmiddle" alt="Auto Capacitación" /> **Auto Capacitación — Entrenamiento Continuo en Producto y Calidad**
